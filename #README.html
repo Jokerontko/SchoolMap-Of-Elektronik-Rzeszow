@@ -280,61 +280,61 @@ get_route.php?room=108&amp;accessible=1</code></pre>
   &quot;category&quot;: &quot;P-1&quot;,
   &quot;instructions&quot;: &quot;Po wejściu do budynku należy skręcić w prawo...&quot;
 }</code></pre>
-        <h3><code>get_route_accessible.php</code></h3>
-        <p>Starszy lub alternatywny plik do obsługi tras. Obecnie główna logika dostępnościowa jest już obsługiwana przez <code>get_route.php</code> przez parametr:</p>
-        <pre><code>accessible=1</code></pre>
-        <p>Jeżeli projekt ma zostać uproszczony, można zostawić tylko <code>get_route.php</code>, o ile <code>map.php</code> odwołuje się właśnie do niego.</p>
-        <h3><code>rozpiskasal.csv</code></h3>
-        <p>Plik z danymi sal.</p>
-        <p>Format:</p>
-        <pre><code>nr sali,stary numer,nazwy,opiekunowie,piętro,nazwy pięter</code></pre>
-        <p>Przykład:</p>
-        <pre><code>108,4,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Piotr Dąbrowski,0,parter</code></pre>
-        <p>Znaczenie kolumn:</p>
-        <p>| Kolumna | Opis |</p>
-        <p>|---|---|</p>
-        <p>| <code>nr sali</code> | aktualny numer sali lub identyfikator pomieszczenia |</p>
-        <p>| <code>stary numer</code> | poprzedni numer sali |</p>
-        <p>| <code>nazwy</code> | nazwa sali lub typ pomieszczenia |</p>
-        <p>| <code>opiekunowie</code> | opiekunowie / nauczyciele przypisani do sali |</p>
-        <p>| <code>piętro</code> | numer piętra, np. <code>-1</code>, <code>0</code>, <code>1</code>, <code>2</code> |</p>
-        <p>| <code>nazwy pięter</code> | nazwa piętra, np. <code>piwnica</code>, <code>parter</code> |</p>
-        <h3><code>rooms_category.txt</code></h3>
-        <p>Plik przypisujący sale do kategorii tras.</p>
-        <p>Format:</p>
-        <pre><code>sala1,sala2,sala3;kategoria</code></pre>
-        <p>Przykład:</p>
-        <pre><code>105,106,107,108;P-1</code></pre>
-        <p>Dzięki kategoriom nie trzeba pisać osobnej instrukcji dojścia dla każdej sali. Kilka sal, które znajdują się w tym samym miejscu lub w tej samej części korytarza, może korzystać z jednej instrukcji.</p>
-        <h3><code>HowToGet.txt</code></h3>
-        <p>Plik z instrukcjami dojścia do sal dla standardowej wersji trasy.</p>
-        <p>Format:</p>
-        <pre><code>KATEGORIA;
+        <h3>
+            <h3><code>rozpiskasal.csv</code></h3>
+            <p>Plik z danymi sal.</p>
+            <p>Format:</p>
+            <pre><code>nr sali,stary numer,nazwy,opiekunowie,piętro,nazwy pięter</code></pre>
+            <p>Przykład:</p>
+            <pre><code>108,4,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Piotr Dąbrowski,0,parter</code></pre>
+            <p>Znaczenie kolumn:</p>
+            <p>| Kolumna | Opis |</p>
+            <p>|---|---|</p>
+            <p>| <code>nr sali</code> | aktualny numer sali lub identyfikator pomieszczenia |</p>
+            <p>| <code>stary numer</code> | poprzedni numer sali |</p>
+            <p>| <code>nazwy</code> | nazwa sali lub typ pomieszczenia |</p>
+            <p>| <code>opiekunowie</code> | opiekunowie / nauczyciele przypisani do sali |</p>
+            <p>| <code>piętro</code> | numer piętra, np. <code>-1</code>, <code>0</code>, <code>1</code>, <code>2</code> |</p>
+            <p>| <code>nazwy pięter</code> | nazwa piętra, np. <code>piwnica</code>, <code>parter</code> |</p>
+            <h3><code>rooms_category.txt</code></h3>
+            <p>Plik przypisujący sale do kategorii tras.</p>
+            <p>Format:</p>
+            <pre><code>sala1,sala2,sala3;kategoria</code></pre>
+            <p>Przykład:</p>
+            <pre><code>105,106,107,108;P-1</code></pre>
+            <p>Dzięki kategoriom nie trzeba pisać osobnej instrukcji dojścia dla każdej sali. Kilka sal, które znajdują się w tym samym miejscu lub w tej samej części korytarza, może korzystać z jednej instrukcji.</p>
+            <h3><code>HowToGet.txt</code></h3>
+            <p>Plik z instrukcjami dojścia do sal dla standardowej wersji trasy.</p>
+            <p>Format:</p>
+            <pre><code>KATEGORIA;
 Instrukcja 1
 Instrukcja 2
 Instrukcja 3</code></pre>
-        <p>Przykład:</p>
-        <pre><code>P-1;
+            <p>Przykład:</p>
+            <pre><code>P-1;
 Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie.
 Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie.
 Pomieszczenie znajduje się po prawej stronie.</code></pre>
-        <h3><code>HowToGetInw.txt</code></h3>
-        <p>Plik z instrukcjami dojścia w wariancie dostępnościowym.</p>
-        <p>Format jest taki sam jak w <code>HowToGet.txt</code>:</p>
-        <pre><code>KATEGORIA;
+            <h3><code>HowToGetInw.txt</code></h3>
+            <blockquote>
+                <p>Na dzień <strong>12.06.2026r.</strong> funkcja HowToGet w wersji dla osób niepełnosprawnych jest wyłączona. Aby ją włączyć należy zaaktualizować instrukcje w pliku <code>HowToGetInw.txt</code>, a następnie w pliku <code>inw_block.txt</code> usunąć parametr "Yes".</p>
+            </blockquote>
+            <p>Plik z instrukcjami dojścia w wariancie dostępnościowym.</p>
+            <p>Format jest taki sam jak w <code>HowToGet.txt</code>:</p>
+            <pre><code>KATEGORIA;
 Instrukcja 1
 Instrukcja 2</code></pre>
-        <h3>Pliki SVG</h3>
-        <p>Mapy pięter są przechowywane jako pliki SVG:</p>
-        <p>| <code>-1.svg</code> | piwnica |</p>
-        <p>| <code>0.svg</code> | parter |</p>
-        <p>| <code>1.svg</code> | 1. piętro |</p>
-        <p>| <code>2.svg</code> | 2. piętro |</p>
-        <p>Pomieszczenia w SVG powinny znajdować się w grupie <code>pomieszczenia</code>, a poszczególne sale powinny mieć identyfikatory lub etykiety możliwe do odczytania przez JavaScript.</p>
-        <p>Zalecana edycja plików SVG w programie: <strong>Inkscape</strong>.</p>
-        <h2>Kolory legendy</h2>
-        <p>Legenda jest generowana automatycznie na podstawie kolorów znalezionych w SVG. Kolory są mapowane w obiekcie <code>COLOR_MAP</code> w <code>map.php</code>.</p>
-        <pre><code>const COLOR_MAP = {
+            <h3>Pliki SVG</h3>
+            <p>Mapy pięter są przechowywane jako pliki SVG:</p>
+            <p>| <code>-1.svg</code> | piwnica |</p>
+            <p>| <code>0.svg</code> | parter |</p>
+            <p>| <code>1.svg</code> | 1. piętro |</p>
+            <p>| <code>2.svg</code> | 2. piętro |</p>
+            <p>Pomieszczenia w SVG powinny znajdować się w grupie <code>pomieszczenia</code>, a poszczególne sale powinny mieć identyfikatory lub etykiety możliwe do odczytania przez JavaScript.</p>
+            <p>Zalecana edycja plików SVG w programie: <strong>Inkscape</strong>.</p>
+            <h2>Kolory legendy</h2>
+            <p>Legenda jest generowana automatycznie na podstawie kolorów znalezionych w SVG. Kolory są mapowane w obiekcie <code>COLOR_MAP</code> w <code>map.php</code>.</p>
+            <pre><code>const COLOR_MAP = {
         "a02c2cff": "Sala lekcyjna",
         "4361eeff": "Toaleta męska",
         "4cc9f0ff": "Toaleta damska",
@@ -353,13 +353,13 @@ Instrukcja 2</code></pre>
         "23cfbfff": "Sala sportowa"
     };
 </code></pre>
-        <p>Jeżeli dodajesz nowy typ pomieszczenia, dodaj jego kolor do <code>COLOR_MAP</code>.</p>
-        <h2>Jak uruchomić projekt</h2>
-        <ol>
-            <li>Wgraj pliki projektu na serwer obsługujący PHP.</li>
-            <li>Upewnij się, że nazwy plików są zgodne z odwołaniami w kodzie:</li>
-        </ol>
-        <pre><code>map.php
+            <p>Jeżeli dodajesz nowy typ pomieszczenia, dodaj jego kolor do <code>COLOR_MAP</code>.</p>
+            <h2>Jak uruchomić projekt</h2>
+            <ol>
+                <li>Wgraj pliki projektu na serwer obsługujący PHP.</li>
+                <li>Upewnij się, że nazwy plików są zgodne z odwołaniami w kodzie:</li>
+            </ol>
+            <pre><code>map.php
 get_room.php
 get_route.php
 rozpiskasal.csv
@@ -370,70 +370,70 @@ HowToGetInw.txt
 0.svg
 1.svg
 2.svg</code></pre>
-        <ol>
-            <li>Umieść wszystkie pliki danych i SVG w tym samym katalogu co <code>map.php</code>, chyba że zmienisz ścieżki w kodzie.</li>
-            <li>Otwórz <code>map.php</code> w przeglądarce przez serwer, np.:</li>
-        </ol>
-        <pre><code>http://localhost/map.php</code></pre>
-        <p>Nie uruchamiaj projektu bezpośrednio jako pliku lokalnego <code>file://</code>, ponieważ zapytania <code>fetch()</code> do PHP i plików SVG mogą wtedy nie działać poprawnie.</p>
-        <h2>Jak dodać nową salę</h2>
-        <ol>
-            <li>Otwórz odpowiedni plik SVG w Inkscape.</li>
-            <li>Dodaj lub oznacz pomieszczenie na mapie.</li>
-            <li>Ustaw numer sali jako identyfikator lub etykietę elementu/grupy w SVG.</li>
-            <li>Dopisz salę do <code>rozpiskasal.csv</code>.</li>
-            <li>Dopisz salę do odpowiedniej kategorii w <code>rooms_category.txt</code>.</li>
-            <li>Jeśli kategoria jeszcze nie istnieje, dodaj instrukcje dojścia w <code>HowToGet.txt</code>.</li>
-            <li>Jeśli potrzebna jest wersja dostępnościowa, dodaj instrukcje także w <code>HowToGetInw.txt</code>.</li>
-            <li>Jeśli użyto nowego koloru pomieszczenia, dopisz go do <code>COLOR_MAP</code> w <code>map.php</code>.</li>
-        </ol>
-        <h2>Jak dodać nową kategorię trasy</h2>
-        <ol>
-            <li>W <code>rooms_category.txt</code> dodaj przypisanie sal do nowej kategorii:</li>
-        </ol>
-        <pre><code>150,151;P-16</code></pre>
-        <ol>
-            <li>W <code>HowToGet.txt</code> dodaj instrukcje dla tej kategorii:</li>
-        </ol>
-        <pre><code>P-16;
+            <ol>
+                <li>Umieść wszystkie pliki danych i SVG w tym samym katalogu co <code>map.php</code>, chyba że zmienisz ścieżki w kodzie.</li>
+                <li>Otwórz <code>map.php</code> w przeglądarce przez serwer, np.:</li>
+            </ol>
+            <pre><code>http://localhost/map.php</code></pre>
+            <p>Nie uruchamiaj projektu bezpośrednio jako pliku lokalnego <code>file://</code>, ponieważ zapytania <code>fetch()</code> do PHP i plików SVG mogą wtedy nie działać poprawnie.</p>
+            <h2>Jak dodać nową salę</h2>
+            <ol>
+                <li>Otwórz odpowiedni plik SVG w Inkscape.</li>
+                <li>Dodaj lub oznacz pomieszczenie na mapie.</li>
+                <li>Ustaw numer sali jako identyfikator lub etykietę elementu/grupy w SVG.</li>
+                <li>Dopisz salę do <code>rozpiskasal.csv</code>.</li>
+                <li>Dopisz salę do odpowiedniej kategorii w <code>rooms_category.txt</code>.</li>
+                <li>Jeśli kategoria jeszcze nie istnieje, dodaj instrukcje dojścia w <code>HowToGet.txt</code>.</li>
+                <li>Jeśli potrzebna jest wersja dostępnościowa, dodaj instrukcje także w <code>HowToGetInw.txt</code>.</li>
+                <li>Jeśli użyto nowego koloru pomieszczenia, dopisz go do <code>COLOR_MAP</code> w <code>map.php</code>.</li>
+            </ol>
+            <h2>Jak dodać nową kategorię trasy</h2>
+            <ol>
+                <li>W <code>rooms_category.txt</code> dodaj przypisanie sal do nowej kategorii:</li>
+            </ol>
+            <pre><code>150,151;P-16</code></pre>
+            <ol>
+                <li>W <code>HowToGet.txt</code> dodaj instrukcje dla tej kategorii:</li>
+            </ol>
+            <pre><code>P-16;
 Pierwszy krok instrukcji.
 Drugi krok instrukcji.
 Pomieszczenie znajduje się po prawej stronie.</code></pre>
-        <ol>
-            <li>Opcjonalnie dodaj wariant dostępnościowy w <code>HowToGetInw.txt</code>:</li>
-        </ol>
-        <pre><code>P-16;
+            <ol>
+                <li>Opcjonalnie dodaj wariant dostępnościowy w <code>HowToGetInw.txt</code>:</li>
+            </ol>
+            <pre><code>P-16;
 Pierwszy krok instrukcji dostępnościowej.
 Drugi krok instrukcji dostępnościowej.</code></pre>
-        <h2>Jak działa wyszukiwanie sali</h2>
-        <p>Po wpisaniu zapytania w wyszukiwarkę JavaScript wykonuje zapytanie:</p>
-        <pre><code>fetch(&quot;get_room.php?room=&quot; + encodeURIComponent(room))</code></pre>
-        <p><code>get_room.php</code> sprawdza plik <code>rozpiskasal.csv</code>. Jeżeli znajdzie pasujący numer sali lub opiekuna, zwraca dane w JSON. Następnie <code>map.php</code> pokazuje modal z informacjami oraz przyciski:</p>
-        <ul>
-            <li><code>Pokaż salę</code>,</li>
-            <li><code>Jak dojść do sali</code>.</li>
-        </ul>
-        <h2>Jak działa wyznaczanie trasy</h2>
-        <p>Po kliknięciu <code>Jak dojść do sali</code> wykonywane jest zapytanie:</p>
-        <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=0&quot;)</code></pre>
-        <p>Dla wersji dostępnościowej:</p>
-        <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=1&quot;)</code></pre>
-        <p><code>get_route.php</code> znajduje kategorię sali w <code>rooms_category.txt</code>, a potem pobiera instrukcje z odpowiedniego pliku tekstowego.</p>
-        <h2>Najczęstsze problemy</h2>
-        <h3>Mapa się nie ładuje</h3>
-        <p>Sprawdź, czy pliki SVG mają poprawne nazwy i znajdują się w katalogu projektu:</p>
-        <pre><code>-1.svg
+            <h2>Jak działa wyszukiwanie sali</h2>
+            <p>Po wpisaniu zapytania w wyszukiwarkę JavaScript wykonuje zapytanie:</p>
+            <pre><code>fetch(&quot;get_room.php?room=&quot; + encodeURIComponent(room))</code></pre>
+            <p><code>get_room.php</code> sprawdza plik <code>rozpiskasal.csv</code>. Jeżeli znajdzie pasujący numer sali lub opiekuna, zwraca dane w JSON. Następnie <code>map.php</code> pokazuje modal z informacjami oraz przyciski:</p>
+            <ul>
+                <li><code>Pokaż salę</code>,</li>
+                <li><code>Jak dojść do sali</code>.</li>
+            </ul>
+            <h2>Jak działa wyznaczanie trasy</h2>
+            <p>Po kliknięciu <code>Jak dojść do sali</code> wykonywane jest zapytanie:</p>
+            <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=0&quot;)</code></pre>
+            <p>Dla wersji dostępnościowej:</p>
+            <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=1&quot;)</code></pre>
+            <p><code>get_route.php</code> znajduje kategorię sali w <code>rooms_category.txt</code>, a potem pobiera instrukcje z odpowiedniego pliku tekstowego.</p>
+            <h2>Najczęstsze problemy</h2>
+            <h3>Mapa się nie ładuje</h3>
+            <p>Sprawdź, czy pliki SVG mają poprawne nazwy i znajdują się w katalogu projektu:</p>
+            <pre><code>-1.svg
 0.svg
 1.svg
 2.svg</code></pre>
-        <h3>Sala nie jest znajdowana</h3>
-        <p>Sprawdź, czy sala istnieje w <code>rozpiskasal.csv</code> oraz czy jej numer zgadza się z identyfikatorem w SVG.</p>
-        <h3>Nie działa trasa do sali</h3>
-        <p>Sprawdź, czy sala jest przypisana do kategorii w <code>rooms_category.txt</code> oraz czy ta kategoria ma instrukcje w <code>HowToGet.txt</code> lub <code>HowToGetInw.txt</code>.</p>
-        <h3>Legenda nie pokazuje nowego typu pomieszczenia</h3>
-        <p>Sprawdź, czy kolor użyty w SVG został dodany do <code>COLOR_MAP</code> w <code>map.php</code>.</p>
-        <h3>PHP zwraca błąd o braku pliku</h3>
-        <p>Sprawdź, czy pliki <code>.txt</code> i <code>.csv</code> znajdują się w tym samym katalogu, z którego uruchamiany jest plik PHP.</p>
+            <h3>Sala nie jest znajdowana</h3>
+            <p>Sprawdź, czy sala istnieje w <code>rozpiskasal.csv</code> oraz czy jej numer zgadza się z identyfikatorem w SVG.</p>
+            <h3>Nie działa trasa do sali</h3>
+            <p>Sprawdź, czy sala jest przypisana do kategorii w <code>rooms_category.txt</code> oraz czy ta kategoria ma instrukcje w <code>HowToGet.txt</code> lub <code>HowToGetInw.txt</code>.</p>
+            <h3>Legenda nie pokazuje nowego typu pomieszczenia</h3>
+            <p>Sprawdź, czy kolor użyty w SVG został dodany do <code>COLOR_MAP</code> w <code>map.php</code>.</p>
+            <h3>PHP zwraca błąd o braku pliku</h3>
+            <p>Sprawdź, czy pliki <code>.txt</code> i <code>.csv</code> znajdują się w tym samym katalogu, z którego uruchamiany jest plik PHP.</p>
     </main>
 </body>
 
