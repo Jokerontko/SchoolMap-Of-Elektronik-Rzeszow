@@ -1,0 +1,141 @@
+.NewsArchive {
+  font-family: "Poppins";
+  margin-bottom: 30px;
+}
+
+.NewsArchive > .NewsArchive-link,
+.NewsArchive > .NewsArchive-link:hover,
+.NewsArchive > .NewsArchive-link:visited,
+.NewsArchive > .NewsArchive-link:link,
+.NewsArchive > .NewsArchive-link:active {
+  text-decoration: none;
+}
+
+.NewsArchive-box {
+  background-color: #5992ca;
+  border-bottom: 5px solid #436e99;
+  display: flex;
+  width: 100%;
+  height: 100px;
+  padding: 15px 25px;
+  align-items: flex-end;
+  justify-content: flex-end;
+  flex-direction: column;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.1s ease-in;
+}
+
+.NewsArchive-box:hover,
+.NewsArchive-box:focus {
+  background-color: #5186bb;
+}
+
+.NewsArchive-title {
+  font-size: 14px;
+  font-weight: 300;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+}
+
+.NewsArchive-date {
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+}
+
+.single_banner {
+  display: flex;
+  align-items: center;
+  background: #cb293c;
+  padding: 25px 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  text-decoration: none !important;
+}
+
+.col-md-4 .single_banner .right {
+  display: none;
+}
+.single_banner .left {
+  display: flex;
+  align-items: center;
+}
+.single_banner .left img {
+  margin-right: 17px;
+}
+
+.single_banner .center {
+  color: #ffffff;
+}
+
+.single_banner .center h3 {
+  margin: 7px 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.single_banner .center p {
+  font-size: 16px;
+  font-weight: 300;
+  margin: 0;
+}
+.single_banner .right {
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  text-transform: uppercase;
+  padding: 15px 0px;
+}
+
+@media (max-width: 573px) {
+  .single_banner .right {
+    display: none;
+  }
+}
+@media (max-width: 544px) {
+  .col-md-12 .single_banner .right,
+  .col-md-6 .single_banner .right {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .single_banner .left img {
+    margin-right: 40px;
+  }
+  .single_banner .right {
+    padding-right: 15px;
+  }
+}
+@media (max-width: 992px) {
+  .single_banner .left img {
+    margin-left: 10px;
+  }
+  .single_banner .right {
+    padding-right: 15px;
+  }
+}
+@media (max-width: 1200px) {
+  .single_banner .left img {
+    margin-left: 15px;
+    margin-right: 55px;
+  }
+  .single_banner .right {
+    padding-right: 30px;
+  }
+}
+@media (min-width: 574px) and (max-width: 991px) {
+  .col-md-4 .single_banner .right {
+    display: block;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .col-md-6 .single_banner .right {
+    display: none;
+  }
+}

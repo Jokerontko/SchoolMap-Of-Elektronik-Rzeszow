@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>README — Interaktywna mapa sal szkoły</title>
+    <link rel="icon" href="https://i.pinimg.com/736x/f3/4f/7a/f34f7ac64104c9e4647e2d3afb376e79.jpg">
+    <style>
+        :root {
+            --accent: #d4293d;
+            --bg: #f6f7fb;
+            --card: #ffffff;
+            --text: #172033;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --code-bg: #0f172a;
+            --inline-code-bg: #f1f5f9;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top left, #ffe4e8 0, transparent 32rem), var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        main {
+            width: min(1000px, calc(100% - 32px));
+            margin: 40px auto;
+            background: rgba(255, 255, 255, .92);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            box-shadow: 0 24px 80px rgba(15, 23, 42, .12);
+            padding: clamp(22px, 4vw, 54px);
+        }
+
+        h1,
+        h2,
+        h3 {
+            line-height: 1.2;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: clamp(2rem, 4vw, 3.4rem);
+            letter-spacing: -0.04em;
+        }
+
+        h1::after {
+            content: "";
+            display: block;
+            width: 96px;
+            height: 6px;
+            margin-top: 18px;
+            border-radius: 999px;
+            background: var(--accent);
+        }
+
+        h2 {
+            margin-top: 2.2em;
+            padding-top: .4em;
+            border-top: 1px solid var(--border);
+            font-size: 1.55rem;
+        }
+
+        h3 {
+            margin-top: 1.6em;
+            color: #334155;
+            font-size: 1.2rem;
+        }
+
+        p {
+            margin: .8em 0;
+        }
+
+        ul,
+        ol {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin: .25rem 0;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+            font-size: .92em;
+        }
+
+        p code,
+        li code,
+        h3 code {
+            background: var(--inline-code-bg);
+            color: #be123c;
+            padding: .15rem .35rem;
+            border-radius: .4rem;
+            border: 1px solid #e2e8f0;
+        }
+
+        pre {
+            overflow-x: auto;
+            padding: 18px 20px;
+            background: var(--code-bg);
+            color: #e2e8f0;
+            border-radius: 16px;
+            border: 1px solid #1e293b;
+        }
+
+        pre code {
+            background: transparent;
+            color: inherit;
+        }
+
+        blockquote {
+            margin: 1.2rem 0;
+            padding: .8rem 1rem;
+            border-left: 5px solid var(--accent);
+            background: #fff1f2;
+            border-radius: 0 14px 14px 0;
+            color: #475569;
+        }
+
+        .meta {
+            display: inline-flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .pill {
+            padding: 6px 10px;
+            background: #fff1f2;
+            color: #9f1239;
+            border: 1px solid #fecdd3;
+            border-radius: 999px;
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            main {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                border: none;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <main>
+        <div class="meta">
+            <span class="pill">PHP</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">SVG</span>
+            <span class="pill">CSV/TXT</span>
+        </div>
+        <h1>Interaktywna mapa sal szkoły</h1>
+        <p>Projekt przedstawia interaktywną mapę szkoły z podziałem na piętra. Użytkownik może przełączać widok pięter, kliknąć pomieszczenie na mapie SVG, wyszukać salę po numerze albo nauczycielu oraz wyświetlić instrukcję dojścia do wybranej sali.</p>
+        <h2>Najważniejsze funkcje</h2>
+        <ul>
+            <li>interaktywna mapa budynku oparta o pliki SVG,</li>
+            <li>przełączanie pięter: piwnica, parter, 1. piętro, 2. piętro,</li>
+            <li>wyszukiwanie sal po numerze oraz po opiekunie/nauczycielu,</li>
+            <li>modal z informacjami o sali,</li>
+            <li>podświetlanie wyszukanej sali na mapie,</li>
+            <li>automatycznie generowana legenda na podstawie kolorów z aktualnie załadowanego SVG,</li>
+            <li>filtrowanie pomieszczeń po typie z legendy,</li>
+            <li>instrukcje dojścia do sali,</li>
+            <li>osobny wariant instrukcji dostępnościowych,</li>
+            <li>obsługa mapy na urządzeniach mobilnych, w tym przybliżanie mapy.</li>
+        </ul>
+        <h2>Technologie</h2>
+        <ul>
+            <li>PHP</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>SVG</li>
+            <li>CSV / TXT jako proste źródła danych</li>
+        </ul>
+        <h2>Struktura plików</h2>
+        <pre><code>.
+├── map.php
+├── get_room.php
+├── get_route.php
+├── get_route_accessible.php
+├── rozpiskasal.csv
+├── rooms_category.txt
+├── HowToGet.txt
+├── HowToGetInw.txt
+├── -1.svg
+├── 0.svg
+├── 1.svg
+├── 2.svg
+└── lupa.png</code></pre>
+        <blockquote>
+            <p>Po wrzuceniu projektu na serwer powinny być nazwane tak, jak odwołuje się do nich kod, czyli m.in. <code>map.php</code>, <code>get_room.php</code>, <code>get_route.php</code>.</p>
+        </blockquote>
+        <h2>Opis plików</h2>
+        <h3><code>map.php</code></h3>
+        <p>Główny plik strony. Zawiera interfejs mapy, przyciski pięter, wyszukiwarkę sal, modal z informacjami, style CSS oraz logikę JavaScript.</p>
+        <p>Najważniejsze elementy:</p>
+        <ul>
+            <li>ładowanie domyślnego pliku <code>0.svg</code>, czyli parteru,</li>
+            <li>przełączanie pięter na podstawie mapowania:</li>
+        </ul>
+        <pre><code>const floorFiles = {
+    &quot;-1&quot;: &quot;-1.svg&quot;,
+    &quot;0&quot;: &quot;0.svg&quot;,
+    &quot;1&quot;: &quot;1.svg&quot;,
+    &quot;2&quot;: &quot;2.svg&quot;
+};</code></pre>
+        <ul>
+            <li>pobieranie danych sali przez <code>get_room.php</code>,</li>
+            <li>pobieranie trasy przez <code>get_route.php</code>,</li>
+            <li>generowanie legendy z kolorów SVG,</li>
+            <li>podświetlanie sali po wyszukaniu,</li>
+            <li>obsługa kliknięć w pomieszczenia SVG.</li>
+        </ul>
+        <h3><code>get_room.php</code></h3>
+        <p>Endpoint zwracający informacje o sali w formacie JSON.</p>
+        <p>Przyjmuje parametr GET:</p>
+        <pre><code>room</code></pre>
+        <p>Przykład:</p>
+        <pre><code>get_room.php?room=108</code></pre>
+        <p>Skrypt odczytuje dane z pliku <code>rozpiskasal.csv</code> i zwraca pierwszy pasujący wynik. Wyszukiwanie działa po:</p>
+        <ul>
+            <li>numerze sali,</li>
+            <li>opiekunie/nauczycielu.</li>
+        </ul>
+        <p>Przykładowa odpowiedź:</p>
+        <pre><code>{
+  &quot;nr_sali&quot;: &quot;108&quot;,
+  &quot;stary_numer&quot;: &quot;4&quot;,
+  &quot;nazwy&quot;: &quot;Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych&quot;,
+  &quot;opiekunowie&quot;: &quot;Piotr Dąbrowski&quot;,
+  &quot;pietro&quot;: &quot;0&quot;,
+  &quot;nazwa_pietra&quot;: &quot;parter&quot;
+}</code></pre>
+        <p>W przypadku błędu zwracany jest obiekt z polem <code>error</code>, np.:</p>
+        <pre><code>{
+  &quot;error&quot;: &quot;Nie znaleziono sali&quot;
+}</code></pre>
+        <h3><code>get_route.php</code></h3>
+        <p>Endpoint zwracający instrukcję dojścia do sali.</p>
+        <p>Przyjmuje parametry GET:</p>
+        <pre><code>room
+accessible</code></pre>
+        <p>Przykłady:</p>
+        <pre><code>get_route.php?room=108&amp;accessible=0
+get_route.php?room=108&amp;accessible=1</code></pre>
+        <p>Działanie:</p>
+        <ol>
+            <li>Pobiera numer sali z parametru <code>room</code>.</li>
+            <li>Szuka sali w <code>rooms_category.txt</code>.</li>
+            <li>Odczytuje kategorię sali.</li>
+            <li>Pobiera instrukcje z:</li>
+        </ol>
+        <p>- <code>HowToGet.txt</code>, gdy <code>accessible=0</code>,</p>
+        <p>- <code>HowToGetInw.txt</code>, gdy <code>accessible=1</code>.</p>
+        <ol>
+            <li>Zwraca kategorię i instrukcje w JSON.</li>
+        </ol>
+        <p>Przykładowa odpowiedź:</p>
+        <pre><code>{
+  &quot;category&quot;: &quot;P-1&quot;,
+  &quot;instructions&quot;: &quot;Po wejściu do budynku należy skręcić w prawo...&quot;
+}</code></pre>
+        <h3><code>get_route_accessible.php</code></h3>
+        <p>Starszy lub alternatywny plik do obsługi tras. Obecnie główna logika dostępnościowa jest już obsługiwana przez <code>get_route.php</code> przez parametr:</p>
+        <pre><code>accessible=1</code></pre>
+        <p>Jeżeli projekt ma zostać uproszczony, można zostawić tylko <code>get_route.php</code>, o ile <code>map.php</code> odwołuje się właśnie do niego.</p>
+        <h3><code>rozpiskasal.csv</code></h3>
+        <p>Plik z danymi sal.</p>
+        <p>Format:</p>
+        <pre><code>nr sali,stary numer,nazwy,opiekunowie,piętro,nazwy pięter</code></pre>
+        <p>Przykład:</p>
+        <pre><code>108,4,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Piotr Dąbrowski,0,parter</code></pre>
+        <p>Znaczenie kolumn:</p>
+        <p>| Kolumna | Opis |</p>
+        <p>|---|---|</p>
+        <p>| <code>nr sali</code> | aktualny numer sali lub identyfikator pomieszczenia |</p>
+        <p>| <code>stary numer</code> | poprzedni numer sali |</p>
+        <p>| <code>nazwy</code> | nazwa sali lub typ pomieszczenia |</p>
+        <p>| <code>opiekunowie</code> | opiekunowie / nauczyciele przypisani do sali |</p>
+        <p>| <code>piętro</code> | numer piętra, np. <code>-1</code>, <code>0</code>, <code>1</code>, <code>2</code> |</p>
+        <p>| <code>nazwy pięter</code> | nazwa piętra, np. <code>piwnica</code>, <code>parter</code> |</p>
+        <h3><code>rooms_category.txt</code></h3>
+        <p>Plik przypisujący sale do kategorii tras.</p>
+        <p>Format:</p>
+        <pre><code>sala1,sala2,sala3;kategoria</code></pre>
+        <p>Przykład:</p>
+        <pre><code>105,106,107,108;P-1</code></pre>
+        <p>Dzięki kategoriom nie trzeba pisać osobnej instrukcji dojścia dla każdej sali. Kilka sal, które znajdują się w tym samym miejscu lub w tej samej części korytarza, może korzystać z jednej instrukcji.</p>
+        <h3><code>HowToGet.txt</code></h3>
+        <p>Plik z instrukcjami dojścia do sal dla standardowej wersji trasy.</p>
+        <p>Format:</p>
+        <pre><code>KATEGORIA;
+Instrukcja 1
+Instrukcja 2
+Instrukcja 3</code></pre>
+        <p>Przykład:</p>
+        <pre><code>P-1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie.
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie.
+Pomieszczenie znajduje się po prawej stronie.</code></pre>
+        <h3><code>HowToGetInw.txt</code></h3>
+        <p>Plik z instrukcjami dojścia w wariancie dostępnościowym.</p>
+        <p>Format jest taki sam jak w <code>HowToGet.txt</code>:</p>
+        <pre><code>KATEGORIA;
+Instrukcja 1
+Instrukcja 2</code></pre>
+        <h3>Pliki SVG</h3>
+        <p>Mapy pięter są przechowywane jako pliki SVG:</p>
+        <p>| <code>-1.svg</code> | piwnica |</p>
+        <p>| <code>0.svg</code> | parter |</p>
+        <p>| <code>1.svg</code> | 1. piętro |</p>
+        <p>| <code>2.svg</code> | 2. piętro |</p>
+        <p>Pomieszczenia w SVG powinny znajdować się w grupie <code>pomieszczenia</code>, a poszczególne sale powinny mieć identyfikatory lub etykiety możliwe do odczytania przez JavaScript.</p>
+        <p>Zalecana edycja plików SVG w programie: <strong>Inkscape</strong>.</p>
+        <h2>Kolory legendy</h2>
+        <p>Legenda jest generowana automatycznie na podstawie kolorów znalezionych w SVG. Kolory są mapowane w obiekcie <code>COLOR_MAP</code> w <code>map.php</code>.</p>
+        <pre><code>const COLOR_MAP = {
+        "a02c2cff": "Sala lekcyjna",
+        "4361eeff": "Toaleta męska",
+        "4cc9f0ff": "Toaleta damska",
+        "2ec4b6ff": "Hala sportowa",
+        "118ab2ff": "Psycholog",
+        "06d6a0ff": "Higienistka",
+        "6a4c93ff": "Wicedyrektor",
+        "7b2cbfff": "Pokój nauczycielski",
+        "90dbf4ff": "Szatnia",
+        "6c757dff": "Pokój gospodarczy",
+        "9d4eddff": "Biuro Erasmus",
+        "ff6600ff": "Winda",
+        "f4a261ff": "Szkoła jazdy",
+        "41993fff": "Biblioteka",
+        "ffb703ff": "Sklepik szkolny",
+        "23cfbfff": "Sala sportowa"
+    };
+</code></pre>
+        <p>Jeżeli dodajesz nowy typ pomieszczenia, dodaj jego kolor do <code>COLOR_MAP</code>.</p>
+        <h2>Jak uruchomić projekt</h2>
+        <ol>
+            <li>Wgraj pliki projektu na serwer obsługujący PHP.</li>
+            <li>Upewnij się, że nazwy plików są zgodne z odwołaniami w kodzie:</li>
+        </ol>
+        <pre><code>map.php
+get_room.php
+get_route.php
+rozpiskasal.csv
+rooms_category.txt
+HowToGet.txt
+HowToGetInw.txt
+-1.svg
+0.svg
+1.svg
+2.svg</code></pre>
+        <ol>
+            <li>Umieść wszystkie pliki danych i SVG w tym samym katalogu co <code>map.php</code>, chyba że zmienisz ścieżki w kodzie.</li>
+            <li>Otwórz <code>map.php</code> w przeglądarce przez serwer, np.:</li>
+        </ol>
+        <pre><code>http://localhost/map.php</code></pre>
+        <p>Nie uruchamiaj projektu bezpośrednio jako pliku lokalnego <code>file://</code>, ponieważ zapytania <code>fetch()</code> do PHP i plików SVG mogą wtedy nie działać poprawnie.</p>
+        <h2>Jak dodać nową salę</h2>
+        <ol>
+            <li>Otwórz odpowiedni plik SVG w Inkscape.</li>
+            <li>Dodaj lub oznacz pomieszczenie na mapie.</li>
+            <li>Ustaw numer sali jako identyfikator lub etykietę elementu/grupy w SVG.</li>
+            <li>Dopisz salę do <code>rozpiskasal.csv</code>.</li>
+            <li>Dopisz salę do odpowiedniej kategorii w <code>rooms_category.txt</code>.</li>
+            <li>Jeśli kategoria jeszcze nie istnieje, dodaj instrukcje dojścia w <code>HowToGet.txt</code>.</li>
+            <li>Jeśli potrzebna jest wersja dostępnościowa, dodaj instrukcje także w <code>HowToGetInw.txt</code>.</li>
+            <li>Jeśli użyto nowego koloru pomieszczenia, dopisz go do <code>COLOR_MAP</code> w <code>map.php</code>.</li>
+        </ol>
+        <h2>Jak dodać nową kategorię trasy</h2>
+        <ol>
+            <li>W <code>rooms_category.txt</code> dodaj przypisanie sal do nowej kategorii:</li>
+        </ol>
+        <pre><code>150,151;P-16</code></pre>
+        <ol>
+            <li>W <code>HowToGet.txt</code> dodaj instrukcje dla tej kategorii:</li>
+        </ol>
+        <pre><code>P-16;
+Pierwszy krok instrukcji.
+Drugi krok instrukcji.
+Pomieszczenie znajduje się po prawej stronie.</code></pre>
+        <ol>
+            <li>Opcjonalnie dodaj wariant dostępnościowy w <code>HowToGetInw.txt</code>:</li>
+        </ol>
+        <pre><code>P-16;
+Pierwszy krok instrukcji dostępnościowej.
+Drugi krok instrukcji dostępnościowej.</code></pre>
+        <h2>Jak działa wyszukiwanie sali</h2>
+        <p>Po wpisaniu zapytania w wyszukiwarkę JavaScript wykonuje zapytanie:</p>
+        <pre><code>fetch(&quot;get_room.php?room=&quot; + encodeURIComponent(room))</code></pre>
+        <p><code>get_room.php</code> sprawdza plik <code>rozpiskasal.csv</code>. Jeżeli znajdzie pasujący numer sali lub opiekuna, zwraca dane w JSON. Następnie <code>map.php</code> pokazuje modal z informacjami oraz przyciski:</p>
+        <ul>
+            <li><code>Pokaż salę</code>,</li>
+            <li><code>Jak dojść do sali</code>.</li>
+        </ul>
+        <h2>Jak działa wyznaczanie trasy</h2>
+        <p>Po kliknięciu <code>Jak dojść do sali</code> wykonywane jest zapytanie:</p>
+        <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=0&quot;)</code></pre>
+        <p>Dla wersji dostępnościowej:</p>
+        <pre><code>fetch(&quot;get_route.php?room=&quot; + encodeURIComponent(lastSearchedRoom) + &quot;&amp;accessible=1&quot;)</code></pre>
+        <p><code>get_route.php</code> znajduje kategorię sali w <code>rooms_category.txt</code>, a potem pobiera instrukcje z odpowiedniego pliku tekstowego.</p>
+        <h2>Najczęstsze problemy</h2>
+        <h3>Mapa się nie ładuje</h3>
+        <p>Sprawdź, czy pliki SVG mają poprawne nazwy i znajdują się w katalogu projektu:</p>
+        <pre><code>-1.svg
+0.svg
+1.svg
+2.svg</code></pre>
+        <h3>Sala nie jest znajdowana</h3>
+        <p>Sprawdź, czy sala istnieje w <code>rozpiskasal.csv</code> oraz czy jej numer zgadza się z identyfikatorem w SVG.</p>
+        <h3>Nie działa trasa do sali</h3>
+        <p>Sprawdź, czy sala jest przypisana do kategorii w <code>rooms_category.txt</code> oraz czy ta kategoria ma instrukcje w <code>HowToGet.txt</code> lub <code>HowToGetInw.txt</code>.</p>
+        <h3>Legenda nie pokazuje nowego typu pomieszczenia</h3>
+        <p>Sprawdź, czy kolor użyty w SVG został dodany do <code>COLOR_MAP</code> w <code>map.php</code>.</p>
+        <h3>PHP zwraca błąd o braku pliku</h3>
+        <p>Sprawdź, czy pliki <code>.txt</code> i <code>.csv</code> znajdują się w tym samym katalogu, z którego uruchamiany jest plik PHP.</p>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,186 @@
+-1-1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Po zejściu schodami należy kierować się w prawo. 
+Pomieszczenie znajduje się po prawej stronie.
+-1-2;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Po zejściu schodami należy kierować się w prawo. 
+Pomieszczenie znajduje się naprzeciwko.
+-1-3;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Po zejściu schodami należy kierować się w prawo, a następnie w lewo. 
+Pomieszczenie znajduje się po prawej stronie.
+-1-4;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Po zejściu schodami należy kierować się w prawo, a następnie w lewo. 
+Pomieszczenie znajduje się na końcu korytarza.
+-1-5;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Po zejściu schodami należy kierować się w prawo, a następnie w lewo. 
+Pomieszczenie znajduje się we wnęce po lewej stronie, naprzeciwko sklepiku szkolnego.
+-1-6;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół, znajdującymi się na końcu korytarza. 
+Pomieszczenie znajduje się naprzeciwko schodów.
+P-0;
+Pomieszczenie znajduje się naprzeciwko głownego wejścia szkoły.
+P-1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Pomieszczenie znajduje się po prawej stronie.
+P-2;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść. 
+Pomieszczenie znajduje się po prawej stronie.
+P-3;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść i kierować się dalej prosto. 
+Pomieszczenie znajduje się po prawej stronie.
+P-4.1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść, a następnie kierować się prosto. 
+Dalej znajdują się drzwi, przez które należy przejść, po czym skręcić w prawo. 
+Pomieszczenie znajduje się po lewej stronie.
+P-4.2;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść, a następnie kierować się prosto. 
+Dalej znajdują się drzwi, przez które należy przejść, po czym skręcić w lewo.
+Pomieszczenie znajduje się po prawej stronie.
+P-5;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść, a następnie kierować się prosto. 
+W pierwszym możliwym korytarzu należy skręcić w lewo.
+P-6;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść. 
+Pomieszczenie znajduje się po lewej stronie.
+P-7;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w drugi korytarz po prawej stronie i kierować się prosto, nie schodząc schodami w dół znajdującymi się po lewej stronie.
+P-8;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w drugi korytarz po prawej stronie a następnie zejść w dół schodami znajdującymi się po lewej stornie.
+Pomieszczenie znajduje się po prawej stronie.
+P-9;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy zejść schodami w dół na półpiętro. 
+Pomieszczenie znajduje się po prawej stronie.
+P-10;
+Po wejściu do budynku skręć w prawo, mijając szatnię po lewej stronie. 
+Pomieszczenie znajduje się po lewej, tuż przed schodami.
+P-11;
+Po wejściu do budynku należy skręcić w lewo mijając szatnię po prawej stronie. 
+Pomieszczenie znajduje się po prawej stronie.
+P-12;
+Po wejściu do budynku należy skręcić w lewo, mijając szatnię po prawej stronie. 
+Po przejściu przez drzwi do budynku hali należy skręcić w prawo. 
+Pomieszczenie znajduje się po prawej stronie.
+P-13;
+Po wejściu do budynku należy skręcić w lewo, mijając szatnię po prawej stronie. 
+Po przejściu przez drzwi do budynku hali należy skręcić w lewo.
+Pomieszczenie znajduje się po lewej stronie.
+P-14;
+Po wejściu do budynku należy skręcić w lewo, mijając szatnię po prawej stronie. 
+Po przejściu przez drzwi do budynku hali należy skręcić w lewo.
+Pomieszczenie znajduje się po prawej stronie.
+P-15;
+Po wejściu do budynku należy skręcić w lewo, mijając szatnię po prawej stronie. 
+Po przejściu przez drzwi do hali należy skręcić w lewo. 
+Następnie należy przejść przez halę sportową znajdującą się po prawej stronie, kierując się w lewo po wejściu.
+1-1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i skręcić w korytarz po lewej stronie. 
+Pomieszczenie znajduje się po prawej stronie.
+1-2;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i skręcić w korytarz po lewej stronie. 
+Po dojściu do końca korytarza, po lewej stronie, przed schodami znajduje się korytarz, w który należy wejść. 
+Pomieszczenie znajduje się po prawej stronie.
+1-3;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i skręcić w korytarz po lewej stronie. 
+Po dojściu do końca korytarza, po lewej stronie, przed schodami znajduje się korytarz, w który należy wejść, a następnie przejść nim prosto do końca. 
+Pomieszczenie znajduje się po prawej stronie.
+1-4;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i skręcić w korytarz po lewej stronie. 
+Po dojściu do końca korytarza, po lewej stronie, przed schodami znajduje się korytarz, w który należy wejść. 
+Pomieszczenie znajduje się po lewej stronie.
+1-5;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i skręcić w korytarz po lewej stronie. 
+Pomieszczenie znajduje się po lewej stronie, pod koniec korytarza.
+1-6;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się prosto i wejść na półpiętro. 
+Pomieszczenie znajduje się po lewej stronie.
+1-7;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo. 
+Pomieszczenie znajduje się po prawej stronie.
+1-8;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i udać się dalej prosto korytarzem. 
+Pomieszczenie znajduje się po prawej stronie.
+1-9;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i kontynuować przejście prosto korytarzem. 
+Po przejściu przez drzwi i wejściu do hali sportowej pomieszczenie znajduje się po prawej stronie.
+1-10;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na wyższe piętro, po czym skierować się w prawo i kontynuować przejście prosto korytarzem. 
+Po przejściu przez drzwi i wejściu do hali sportowej należy skierować się w lewo. 
+Pomieszczenie znajduje się po lewej stronie.
+1-11;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie, przed schodami, należy skręcić w pierwszy korytarz po prawej stronie. 
+Na końcu korytarza znajduje się wnęka po lewej stronie, przez którą należy przejść, a następnie kierować się prosto. 
+Dalej znajdują się drzwi, przez które należy przejść, po czym skręcić w prawo. 
+Na końcu korytarza znajdują się schody, którymi należy wejść na pierwsze piętro. 
+Pomieszczenie znajduje się po prawej stronie.
+<strong> Uwaga: nie ma bezpośredniego przejścia z pierwszego piętra do pomieszczenia. </strong>
+2-1;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo. 
+Pomieszczenie znajduje się po prawej stronie.
+2-2;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo i wejść schodami znajdującymi się po lewej stronie.
+Pomieszczenie znajduje się po prawej stronie.
+2-3;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo i wejść schodami znajdującymi się po lewej stronie. 
+Na końcu korytarza, przed klatką schodową, po lewej stronie znajduje się korytarz, którym należy przejść. 
+Pomieszczenie znajduje się po prawej stronie.
+2-4;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo i wejść schodami znajdującymi się po lewej stronie. 
+Na końcu korytarza, przed klatką schodową, po lewej stronie znajduje się korytarz, którym należy przejść. 
+Na końcu korytarza znajdują się drzwi, przez które należy przejść, a następnie skierować się w prawo. 
+Pomieszczenie znajduje się po lewej stronie.
+2-5;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo i wejść schodami znajdującymi się po lewej stronie. 
+Na końcu korytarza, przed klatką schodową, po lewej stronie znajduje się korytarz, którym należy przejść. 
+Na końcu korytarza znajdują się drzwi, przez które należy przejść, a następnie skierować się w lewo. 
+Pomieszczenie znajduje się po prawej stronie.
+2-6;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro, po czym skierować się w prawo i wejść schodami znajdującymi się po lewej stronie. 
+Na końcu korytarza, przed klatką schodową, po lewej stronie znajduje się korytarz, którym należy przejść. 
+Pomieszczenie znajduje się po lewej stronie.
+2-7;
+Po wejściu do budynku należy skręcić w prawo, mijając szatnię po lewej stronie. 
+Następnie należy wejść schodami na drugie piętro.
+Pomieszczenie znajduje się po lewej stronie. 

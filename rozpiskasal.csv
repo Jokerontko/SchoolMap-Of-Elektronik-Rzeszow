@@ -1,0 +1,95 @@
+nr sali,stary numer,nazwy,opiekunowie,piętro,nazwy pięter
+001,000,pomieszenie gospodarcze,,-1,piwnica
+002,001,pomieszenie gospodarcze,,-1,piwnica
+003,002,klasopracownia historii,Edward Dudziak,-1,piwnica
+004,04,pomieszczenie administracyjne,,-1,piwnica
+005,004,klasopracownia historii,Katarzyna Miśta,-1,piwnica
+006,005,sklepik szkolny,,-1,piwnica
+007,006,pomieszenie gospodarcze,,-1,piwnica
+009,008,klasopracownia podstaw przedsiębiorczości,Anna Pękala,-1,piwnica
+010,09,pomieszczenie administracyjne,,-1,piwnica
+011,010,pomieszczenie socjalne,,-1,piwnica
+012,011,pomieszczenie administracyjne,,-1,piwnica
+013,013,Pomieszczenie administracyjne,,-1,piwnica
+008,"05a,06a",pomieszenie gospodarcze,,-1,piwnica
+126,13,Biblioteka,"Edyta Chorzępa, Marzena Kochman, Magdalena Dusza",0,parter
+szatnia,,Szatnia,,0,parter
+102,12,Klasopracownia biologii,Elżbieta Czech,0,parter
+103,11,Kierownik gospodarczy,Sebastian Boczkaj,0,parter
+105,1,Klasopracownia przedmiotów zawodowych,Daria Matłosz,0,parter
+106,2,Klasopracownia przedmiotów zawodowych,Grzegorz Ciasnocha,0,parter
+107,3,Klasopracownia przedmiotów zawodowych,Anna Świerk,0,parter
+108,4,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Piotr Dąbrowski,0,parter
+110,18,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Piotr Lipka,0,parter
+111,19,Pracownia urządzeń techniki komputerowej,Lesław Micał,0,parter
+113,-,Klasopracownia języka angielskiego,Aneta Kamińska,0,parter
+114,-,Klasopracownia języka angielskiego,Danuta Faluszczak,0,parter
+119,-,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Łukasz Mędrygał,0,parter
+120,-,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Leszek Świerk,0,parter
+121,-,Pracownia technik wytwarzania,Wiesław Soja,0,parter
+122,-,Pracownia technik wytwarzania,Krzysztof Stec,0,parter
+127,4c,Pracownia instalacji i eksploatacji urządzeń elektronicznych,Witold Liszcz,0,parter
+128,4d,Pracownia instalacji i eksploatacji urządzeń elektronicznych,Witold Liszcz,0,parter
+129,4a,Pracownia aplikacji internetowej i grafiki komputerowej,Antoni Kuźniar,0,parter
+131,5a,serwerownia,,0,parter
+132,5,dział kadr,,0,parter
+133,6,biuro projektów UE ERASMUS+,,0,parter
+137,9,Sala gimnastyczna,Piotr Ziemiński,0,parter
+139,2H,Kierownik gospodarczy,Sebastian Boczkaj,0,parter
+140,3h,Szatnia,,0,parter
+141,-,Klasopracownia języka angielskiego ,Barbara Bryś-Marszałek,0,parter
+143,6h,Pomieszczenie gospodarcze,,0,parter
+145,8h,Pokój nauczycieli WF,"Grzegorz Bojarski, Mariusz Bozacki, Agnieszka Kinczel, Agata Kubiak, Aneta Tyczyńska",0,parter
+146,9h,Pokój nauczycieli WF,"Wojciech Gotkowski, Artur Kiec, Maciej Leś, Piotr Ziemiński           ",0,parter
+sil,-,Siłownia,,0,parter
+PingPong,-,Sala sportowa,,1,pierwsze piętro
+148,-,Hala sportowa,Mariusz Bozacki,0,parter
+152,"19h,s1",Szatnia wychowania fizycznego,,0,parter
+153,"16h,s2",Szatnia wychowania fizycznego,,0,parter
+154,"14h,s3",Szatnia wychowania fizycznego,,0,parter
+155,"11h,s4",Szatnia wychowania fizycznego,,0,parter
+156,121,Pomieszczenie gospodarcze,,0,parter
+158,115,Sekretariat,,0,parter
+161,119,Administracja,"Aneta Wolanin, Aneta Nowak",0,parter
+162,120,Księgowość,Iwona Domaradzka,0,parter
+201,103,Pokój nauczycielski,Alina Głowacka,1,pierwsze piętro
+203,102h,Klasopracownia języka angielskiego,Agnieszka Gonet-Czechowicz,1,pierwsze piętro
+204,103h,Pedagog Psycholog,"Bernadeta Duda, Marzena Ludera, Aneta Solecka, Beata Świstara",1,pierwsze piętro
+205,104h,Wicedyrektor,Janusz Gudyka,1,pierwsze piętro
+206,105h,Higienistka szkolna,Beata Bator-Grabiec,1,pierwsze piętro
+211,110h,Klasopracownia języka niemieckiego,Natalia Pacześniak,1,pierwsze piętro
+212,111h,Pokój konsultacji Pedagog / Psycholog,,1,pierwsze piętro
+213,112h,Klasopracownia języka niemieckiego,Alina Głowacka,1,pierwsze piętro
+214,104,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Adam Mandzelowski,1,pierwsze piętro
+215,105,Pracownia aplikacji internetowej ,Katarzyna Dymura,1,pierwsze piętro
+216,106,Pracownia automatyki,Robert Białogłowski,1,pierwsze piętro
+217,107,Pracownia automatyki,Agnieszka Marć,1,pierwsze piętro
+219,110,Pracownia lokalnych sieci komputerowych i sieciowych systemów operacyjnych,Leszek Świerk,1,pierwsze piętro
+220,110a,Klasopracownia języka angielskiego,Grzegorz Wójcik,1,pierwsze piętro
+221,111,Pracownia elektryczna i elektroniczna pracownia układów analogowych i cyfrowych,Zbigniew Król,1,pierwsze piętro
+224,-,Klasopracownia języka angielskiego,Katarzyna Kochmańska-Kurasz,1,pierwsze piętro
+225,-,Klasopracownia języka angielskiego,Justyna Białek,1,pierwsze piętro
+226,-,Pracownia instalacji i eksploatacji urządzeń elektronicznych,Mieczysław Czyż,1,pierwsze piętro
+227,-,Pracownia instalacji i eksploatacji urządzeń elektronicznych,Mieczysław Czyż,1,pierwsze piętro
+230,112,Pracownia urządzeń techniki komputerowej,Wojciech Chmiel,1,pierwsze piętro
+231,113a,Pracownia grafiki komputerowej,Ineza Wilusz,1,pierwsze piętro
+232,113,Pracownia baz danych i aplikacji internetowych,Paweł Głowacki,1,pierwsze piętro
+233,114,Aula - półpiętro,,1,pierwsze piętro
+221',111',Pracownia elektryczna i elektroniczna pracownia układów analogowych i cyfrowych,Zbigniew Król,1,pierwsze piętro
+300,214,Studio,,2,drugie piętro
+302,-,Pomieszczenie pomocnicze chemii,,2,drugie piętro
+303,203,Klasopracownia chemii,Anita Paczkowska-Kowalik,2,drugie piętro
+304,204,Klasopracownia matematyki,Agnieszka Rokita,2,drugie piętro
+305,205,Klasopracownia fizyki,Monika Jaszek,2,drugie piętro
+306,206,Klasopracownia fizyki,Katarzyna Szydełko,2,drugie piętro
+307,207,Klasopracownia języka niemieckiego,Anita Niedziałek,2,drugie piętro
+308,208,Klasopracownia języka polskiego,Maria Wilk,2,drugie piętro
+309,209,Klasopracownia języka polskiego,Beata Kotelnicka,2,drugie piętro
+310,210,Klasopracownia geografii,Monika Halicka,2,drugie piętro
+312,-,Klasopracownia języka polskiego,Monika Walat,2,drugie piętro
+313,-,Klasopracownia matematyki,Bernadetta Littak-Wdowik,2,drugie piętro
+314,-,Klasopracownia matematyki,Paweł Krasny,2,drugie piętro
+317,211,Klasopracownia matematyki,Beata Bieńko,2,drugie piętro
+318,212,Klasopracownia matematyki,Iwona Dyderska,2,drugie piętro
+319,213,Klasopracownia języka polskiego,Lucyna Drążek,2,drugie piętro
+303K,203K,Korytarz obok 303,,2,drugie piętro
