@@ -36,15 +36,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.4824562"
-     inkscape:cx="1364.8907"
-     inkscape:cy="278.78178"
+     inkscape:zoom="0.9649124"
+     inkscape:cx="543.57266"
+     inkscape:cy="197.42725"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer7">
+     inkscape:current-layer="g10">
     <inkscape:page
        x="0"
        y="0"
@@ -1282,5 +1282,58 @@
        height="38.015781"
        x="1068.8682"
        y="716.01721" />
+  </g>
+  <g
+     id="g10"
+     inkscape:label="Kategorie sal">
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect10"
+       width="170.99998"
+       height="346.14542"
+       x="231.70499"
+       y="363.99774"
+       transform="translate(-209.94136,-246.88867)"
+       inkscape:label="-1-1" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect11"
+       width="419.17285"
+       height="293.12787"
+       x="20.518951"
+       y="480.72971"
+       inkscape:label="-1-2" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect12"
+       width="602.37775"
+       height="296.05914"
+       x="458.74512"
+       y="385.46313"
+       inkscape:label="-1-3" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect13"
+       width="816.65442"
+       height="429.0545"
+       x="1092.3271"
+       y="252.8727"
+       inkscape:label="-1-4" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect14"
+       width="668.33154"
+       height="256.48688"
+       x="641.95001"
+       y="-1.4656394"
+       inkscape:label="-1-5" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect15"
+       width="169.96362"
+       height="134.72725"
+       x="458.07266"
+       y="117.10908"
+       inkscape:label="-1-6" />
   </g>
 </svg>

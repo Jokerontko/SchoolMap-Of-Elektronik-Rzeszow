@@ -112,6 +112,17 @@
             border: 1px solid #1e293b;
         }
 
+        .lista-rozwijana {
+            max-height: calc(15 * 1.4em);
+            overflow-y: auto;
+            overflow-x: auto;
+            width: fit-content;
+            max-width: 70%;
+            margin-left: auto;
+            margin-right: auto;
+
+        }
+
         pre code {
             background: transparent;
             color: inherit;
@@ -303,6 +314,59 @@ get_route.php?room=108&amp;accessible=1</code></pre>
             <p>Przykład:</p>
             <pre><code>105,106,107,108;P-1</code></pre>
             <p>Dzięki kategoriom nie trzeba pisać osobnej instrukcji dojścia dla każdej sali. Kilka sal, które znajdują się w tym samym miejscu lub w tej samej części korytarza, może korzystać z jednej instrukcji.</p>
+            <p>Lista kategorii</p>
+            <pre class="lista-rozwijana"><code>stan na dzień 15.06.2026
+kategoria | sale
+---------------------------
+       PIĘTRO -1
+-1-1 | 001, 002
+-1-2 | 003, 004
+-1-3 | 005, 006, 007
+-1-4 | 008
+-1-5 | 009, 010, 011, 012
+-1-6 | 013
+---------------------------
+       PIĘTRO 0
+P-0  | 139, 140
+P-1  | 105, 106, 107, 108
+P-2  | 110, 111
+P-3  | 113, 114
+P-41 | 119, 120
+P-42 | 121, 122
+P-5  | 126
+P-6  | 127, 128
+P-7  | 129
+P-8  | 131, 132, 133
+P-9  | 137
+P-10 | 102, 103
+P-11 | 141
+P-12 | 145, 146
+P-13 | 152, 153, 154, 155
+P-14 | Hala sportowa
+P-15 | Siłownia
+---------------------------
+       PIĘTRO 1
+1-1  | 214, 215, 216, 217
+1-2  | 219, 220
+1-3  | 221
+1-4  | 230, 231
+1-5  | 232
+1-6  | Aula
+1-7  | 201
+1-8  | 203, 204, 205, 206
+1-9  | Sala PingPong
+1-10 | 211, 212, 213
+1-11 | 224, 225, 226, 227
+---------------------------
+       PIĘTRO 2
+2-1 | 302, 303
+2-2 | 304, 305, 306, 307
+2-3 | 308, 309, 310
+2-4 | 312
+2-5 | 313, 314
+2-6 | 317, 318, 319
+2-7 | Studio
+        </code></pre>
             <h3><code>HowToGet.txt</code></h3>
             <p>Plik z instrukcjami dojścia do sal dla standardowej wersji trasy.</p>
             <p>Format:</p>

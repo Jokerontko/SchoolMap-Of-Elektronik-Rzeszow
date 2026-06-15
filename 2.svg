@@ -49,15 +49,15 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.221852"
-     inkscape:cx="94.528634"
-     inkscape:cy="899.04506"
+     inkscape:zoom="0.86397984"
+     inkscape:cx="545.73033"
+     inkscape:cy="396.42129"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g29">
+     inkscape:current-layer="g11">
     <inkscape:page
        x="0"
        y="0"
@@ -787,7 +787,7 @@
            sodipodi:role="line"
            id="tspan3"
            x="587.23193"
-           y="915.73907"></tspan><tspan
+           y="915.73907" /><tspan
            sodipodi:role="line"
            id="tspan4"
            x="587.23193"
@@ -3387,5 +3387,65 @@
        style="display:inline;fill:none;stroke:#808080;stroke-width:1.2432;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
        transform="matrix(0,0.16,0.16,0,0,0)"
        mask="none" />
+  </g>
+  <g
+     id="g11"
+     inkscape:label="Kategorie sal">
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.78664"
+       id="rect11"
+       width="169.76807"
+       height="216.40031"
+       x="10.995152"
+       y="785.01794"
+       inkscape:label="2-1" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect12"
+       width="665.52478"
+       height="157.41109"
+       x="240.74635"
+       y="796.31488"
+       inkscape:label="2-2" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect27"
+       width="131.94753"
+       height="500.01166"
+       x="864.60352"
+       y="225.69971"
+       inkscape:label="2-3" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect28"
+       width="208.3382"
+       height="127.31779"
+       x="862.28864"
+       y="11.574345"
+       inkscape:label="2-4" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect31"
+       width="425.93585"
+       height="133.10497"
+       x="428.25073"
+       y="9.2594757"
+       inkscape:label="2-5" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect32"
+       width="125.00291"
+       height="501.1691"
+       x="690.98834"
+       y="219.91254"
+       inkscape:label="2-6" />
+    <rect
+       style="display:none;fill:#0000ff;stroke-width:1.5874"
+       id="rect33"
+       width="157.41109"
+       height="38.195335"
+       x="72.918365"
+       y="653.95044"
+       inkscape:label="2-7" />
   </g>
 </svg>
